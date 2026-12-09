@@ -87,19 +87,19 @@ let imageFiles = {
     projects: {
 
         "money lite": [
-            "project_1.png"
+            "project_1_money_lite.png"
         ],
 
         "shopping list": [
-            "project_2.png"
+            "project_2_shopping_list.png"
         ],
 
         "Ellie": [
-            "project_3.png"
+            "project_3_ellie.png"
         ],
 
         "Overseer": [
-            "project_4.jpg"
+            "project_4_overseer.jpg"
         ]
     },
 
